@@ -1,4 +1,4 @@
-{{hidden|
+{{hidden|asd
 |    |       Team Name       | RIPS | Storing Groceries | Help Me Carry | Speech & Person | GPSR | Stage 1 | Restaurant | EEGPSR | Set a Table | Open Challenge | Stage 2 | Final | Final     |
 |----|:---------------------|:----:|:-----------------:|:-------------:|:---------------:|:----:|:-------:|:----------:|:------:|:-----------:|:--------------:|:-------:|:-----:|-----------|
 | 1  | Homer@UniKoblenz      |  37  |         15        |       40      |       145       |  12  |   249   |     103    |   65   |      10     |       175      |   602   |       | 1st Place |
