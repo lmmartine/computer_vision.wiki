@@ -1,4 +1,4 @@
-![Score 2017](computer_vision/RobocupAtHomeScores2017.png)
+[Score 2017](https://github.com/lmmartine/computer_vision/RobocupAtHomeScores2017.png)
 
 |    |       Team Name       | RIPS | Storing Groceries | Help Me Carry | Speech & Person | GPSR | Stage 1 | Restaurant | EEGPSR | Set a Table | Open Challenge | Stage 2 | Final | Final     |
 |----|:---------------------|:----:|:-----------------:|:-------------:|:---------------:|:----:|:-------:|:----------:|:------:|:-----------:|:--------------:|:-------:|:-----:|-----------|
